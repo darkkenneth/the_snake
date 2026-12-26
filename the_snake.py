@@ -1,6 +1,7 @@
 import random
 import pygame
 
+# Константы
 CELL_SIZE = 20
 FIELD_WIDTH = 640
 FIELD_HEIGHT = 480
@@ -14,8 +15,8 @@ class GameObject:
         self.position = position
         self.body_color = None
 
-    def draw(self):
-        """Метод для отрисовки объекта. Должен быть переопределён в наследниках."""
+    def draw(self, surface):
+        """Метод для отрисовки объекта. Переопределяется в наследниках."""
         pass
 
 
